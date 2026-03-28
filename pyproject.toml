@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-dna"
+version = "0.1.0"
+description = "🧬 程式碼 DNA — 解碼你的程式碼基因，將原始碼轉化為獨特的 DNA 序列"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "lin-r0987765", email = "r0987765@gmail.com"},
+]
+keywords = ["code-analysis", "visualization", "dna", "fingerprint", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+code-dna = "code_dna.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/lin-r0987765/code-dna"
+Repository = "https://github.com/lin-r0987765/code-dna"
+Issues = "https://github.com/lin-r0987765/code-dna/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
